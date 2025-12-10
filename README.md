@@ -21,3 +21,7 @@ Oyunun mantığı, klasik Google Dino oyununa benzer şekilde çalışır:
 - Oyun mantığı ve event loop (setup/draw) yapısını öğrenmek  
 - Basit kullanıcı etkileşimi ve animasyon kontrolü  
 - Processing ve Java diline aşinalık kazanmak
+
+<img width="992" height="531" alt="kacis-oyunu-fotograff" src="https://github.com/user-attachments/assets/211ee006-b896-4cdc-a361-bd657f0fcb37" />
+
+<img width="995" height="533" alt="kacis-oyunu-fotograf" src="https://github.com/user-attachments/assets/2b253d9c-b0ad-4fce-a841-171b261e076d" />
